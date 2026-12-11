@@ -15,7 +15,7 @@ export default function TestimonialsSection() {
       <div className="notes">
         {TESTIMONIALS.map((t) => (
           <figure key={t.name} className="note">
-            <div className="note__stars" aria-label="5 de 5 estrellas">
+            <div className="note__stars" role="img" aria-label="5 de 5 estrellas">
               {Array.from({ length: 5 }, (_, i) => (
                 <Icon key={i} name="star" size={16} />
               ))}
