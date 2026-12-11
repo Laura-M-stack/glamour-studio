@@ -38,6 +38,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  /* Con el clip solo en body, el celular igual ensanchaba la página a 377px y la achicaba al mostrarla */
+  overflow-x: clip;
 }
 
 body {
