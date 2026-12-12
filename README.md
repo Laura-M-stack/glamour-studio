@@ -27,7 +27,7 @@ React 19 · TypeScript · Vite 7 · Framer Motion · Vitest
 npm install
 npm run dev
 npm test        # tests de la lógica de turnos
-npm run build   # chequea tipos, compila y publica en GitHub Pages
+npm run build   # chequea tipos y compila (se publica solo al fusionar en main)
 ```
 
 ## Créditos
