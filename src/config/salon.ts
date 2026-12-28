@@ -110,7 +110,7 @@ export const TESTIMONIALS = [
     service: "Color y corte",
   },
   {
-    text: "Fui para un casamiento y el maquillaje me duró toda la noche, incluso bailando. Súper prolijas.",
+    text: "Fui para un casamiento y el maquillaje me duró toda la noche, incluso bailando. Superprolijas.",
     name: "Luciana P.",
     service: "Maquillaje social",
   },
